@@ -1,5 +1,5 @@
 
-# 🕷️ Spider AI Trading Bot
+# 🕷️ Spider AI Trading Bot Demo
 
 ### Intelligent Trading. Automated Execution. Data-Driven Decisions.
 
